@@ -1,0 +1,23 @@
+.radio-container {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.radio-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.radio-options {
+  display: flex;
+  gap: 16px;
+}
+
+.radio-option {
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
